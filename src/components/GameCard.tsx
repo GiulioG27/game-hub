@@ -1,4 +1,3 @@
-import "./GameCard.css";
 import type { Game } from "@/hooks/useGames";
 import { Card, CardBody, Heading, HStack, Image, Text } from "@chakra-ui/react";
 import PlatformIconList from "./PlatformIconList";
