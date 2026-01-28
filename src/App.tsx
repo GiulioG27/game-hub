@@ -13,11 +13,15 @@ function App() {
         base: `"nav" "main"`,
         lg: `"nav nav" "aside main"`,
       }}
+      templateColumns={{
+        base: "1fr", //takes up all available space
+        lg: "200px 1fr",
+      }}
     >
       <GridItem area="nav" bg="bg.panel">
         <Navbar />
       </GridItem>
-      <GridItem area="aside" hideBelow="lg">
+      <GridItem area="aside" paddingX={5} hideBelow="lg">
         <GenreList />
       </GridItem>
       <GridItem area="main">
