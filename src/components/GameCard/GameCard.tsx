@@ -1,21 +1,19 @@
-import Button from "react-bootstrap/Button";
-import Card from "react-bootstrap/Card";
-
 import "./GameCard.css";
+import type { Game } from "@/hooks/useGames";
+import { Card, CardBody, Heading, Image } from "@chakra-ui/react";
 
-function GameCard() {
+interface Props {
+  game: Game;
+}
+
+function GameCard({ game }: Props) {
   return (
-    <Card className="game-card">
-      <Card.Img variant="top" src="images/limbo.png" />
-      <Card.Body>
-        <Card.Title>Card Title</Card.Title>
-        <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
-        </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
-      </Card.Body>
-    </Card>
+    <Card.Root borderRadius="10px" overflow="hidden">
+      <Image src={game.background_image} />
+      <CardBody>
+        <Heading fontSize="lg">{game.name}</Heading>
+      </CardBody>
+    </Card.Root>
   );
 }
 

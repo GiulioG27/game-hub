@@ -1,24 +1,11 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
 
 import "./components/GameCard/GameCard";
-import GameCard from "./components/GameCard/GameCard";
-import {
-  Button,
-  ChakraProvider,
-  defaultSystem,
-  Grid,
-  GridItem,
-  Show,
-  Theme,
-} from "@chakra-ui/react";
+import { Grid, GridItem } from "@chakra-ui/react";
 import Navbar from "./components/Navbar";
-import { ColorModeProvider, useColorMode } from "./components/ui/color-mode";
+import GameGrid from "./components/GameGrid";
 
 function App() {
-  const { colorMode } = useColorMode();
   return (
     <Grid
       templateAreas={{
@@ -29,11 +16,11 @@ function App() {
       <GridItem area="nav" bg="bg.panel">
         <Navbar />
       </GridItem>
-      <GridItem area="aside" bg="gold" hideBelow="lg">
+      <GridItem area="aside" hideBelow="lg">
         Aside
       </GridItem>
-      <GridItem area="main" bg="dodgerblue">
-        Main
+      <GridItem area="main">
+        <GameGrid></GameGrid>
       </GridItem>
     </Grid>
   );
