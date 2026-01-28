@@ -12,6 +12,7 @@ export interface Game {
   name: string;
   background_image: string;
   parent_platforms: { platform: Platform }[]; //array of objects that have a platform param
+  metacritic: number;
 }
 
 interface FetchGamesResponse {
