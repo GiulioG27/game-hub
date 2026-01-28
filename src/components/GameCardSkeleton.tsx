@@ -3,7 +3,7 @@ import React from "react";
 
 function GameCardSkeleton() {
   return (
-    <Card.Root width="300px" borderRadius="10px" overflow="hidden">
+    <Card.Root>
       <Skeleton height={"200px"} />
       <CardBody>
         <SkeletonText />
