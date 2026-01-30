@@ -11,7 +11,7 @@ function CriticScore({ score }: Props) {
     <div>
       <Badge
         fontSize="14px"
-        paddingX={2}
+        paddingX={1}
         borderRadius={"4px"}
         colorPalette={color}
       >

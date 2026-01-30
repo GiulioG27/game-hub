@@ -7,7 +7,7 @@ interface Props {
 
 function GameCardContainer({ children }: Props) {
   return (
-    <Box borderRadius="10px" overflow="hidden">
+    <Box borderRadius="5px" overflow="hidden">
       {children}
     </Box>
   );
