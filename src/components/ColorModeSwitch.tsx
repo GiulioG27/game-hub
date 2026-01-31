@@ -8,7 +8,7 @@ function ColorModeSwitch() {
     <HStack>
       <Switch.Root checked={colorMode === "dark"} colorPalette={"green"}>
         <Switch.Control onClick={toggleColorMode} />
-        <Switch.Label>Dark Mode</Switch.Label>
+        <Switch.Label whiteSpace={"nowrap"}>Dark Mode</Switch.Label>
       </Switch.Root>
     </HStack>
   );
